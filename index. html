@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Informasi Obat Lapas Kelas IIA Bojonegoro</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f6f5;
+    color: #263238;
+    line-height: 1.6;
+}
+
+header {
+    background: #064e3b;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 23px;
+}
+
+header p {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+nav {
+    background: #043b2e;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background: #198754;
+    border-radius: 5px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #065f46, #10b981);
+    color: white;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px 15px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+h2 {
+    color: #065f46;
+    margin-bottom: 15px;
+}
+
+h3 {
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 11px;
+    text-align: left;
+}
+
+th {
+    background: #065f46;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f1f8f5;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.warning {
+    background: #fff3cd;
+    padding: 15px;
+    border-left: 5px solid #e0a800;
+    margin-top: 15px;
+}
+
+.danger {
+    background: #fee2e2;
+    padding: 15px;
+    border-left: 5px solid #dc2626;
+    margin-top: 15px;
+}
+
+footer {
+    background: #043b2e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+button {
+    background: #065f46;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 19px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>LAPAS KELAS IIA BOJONEGORO</h1>
+    <p>INFORMASI OBAT DAN TATA TERTIB PENITIPAN OBAT</p>
+</header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#antibiotik">Antibiotik</a>
+    <a href="#diperbolehkan">Obat Diizinkan</a>
+    <a href="#dilarang">Obat Dilarang</a>
+    <a href="#prosedur">Prosedur</a>
+</nav>
+
+<section class="hero" id="beranda">
+    <h2>SELAMAT DATANG</h2>
+    <p>
+        Pusat Informasi Obat Lapas Kelas IIA Bojonegoro.
+        Kenali jenis obat dan ketentuan penitipan obat
+        sebelum berkunjung.
+    </p>
+</section>
+
+<div class="container">
+
+<section class="card">
+    <h2>Informasi Umum</h2>
+    <p>
+        Website ini disediakan sebagai media informasi
+        bagi keluarga Warga Binaan mengenai jenis obat,
+        antibiotik, dan ketentuan penitipan obat di
+        Lapas Kelas IIA Bojonegoro.
+    </p>
+
+    <div class="warning">
+        <b>PERHATIAN!</b>
+        Setiap obat yang akan diberikan kepada Warga Binaan
+        wajib mendapatkan izin dan pengawasan dari dokter
+        dan/atau petugas kesehatan Lapas.
+    </div>
+</section>
+
+<section class="card" id="antibiotik">
+    <h2>Daftar Jenis Obat Antibiotik</h2>
+
+    <input type="text" id="cari"
+    placeholder="Cari nama antibiotik..."
+    onkeyup="filterTable()">
+
+    <table id="tabelAntibiotik">
+        <tr>
+            <th>No</th>
+            <th>Nama Obat</th>
+            <th>Kegunaan Umum</th>
+        </tr>
+
+        <tr><td>1</td><td>Amoxicillin</td><td>Infeksi bakteri</td></tr>
+        <tr><td>2</td><td>Cefixime</td><td>Infeksi bakteri</td></tr>
+        <tr><td>3</td><td>Cefadroxil</td><td>Infeksi bakteri</td></tr>
+        <tr><td>4</td><td>Ciprofloxacin</td><td>Infeksi bakteri tertentu</td></tr>
+        <tr><td>5</td><td>Azithromycin</td><td>Infeksi bakteri tertentu</td></tr>
+        <tr><td>6</td><td>Metronidazole</td><td>Infeksi bakteri anaerob dan parasit tertentu</td></tr>
+        <tr><td>7</td><td>Cotrimoxazole</td><td>Infeksi bakteri tertentu</td></tr>
+        <tr><td>8</td><td>Doxycycline</td><td>Infeksi bakteri tertentu</td></tr>
+        <tr><td>9</td><td>Ceftriaxone</td><td>Infeksi bakteri tertentu</td></tr>
+        <tr><td>10</td><td>Clindamycin</td><td>Infeksi bakteri tertentu</td></tr>
+    </table>
+
+    <div class="warning">
+        Antibiotik hanya boleh digunakan berdasarkan
+        resep dokter. Tidak diperbolehkan menggunakan
+        antibiotik secara sembarangan.
+    </div>
+</section>
+
+<section class="card" id="diperbolehkan">
+    <h2>Obat yang Dapat Diizinkan</h2>
+
+    <p>Contoh obat yang dapat dipertimbangkan untuk kebutuhan pengobatan:</p>
+
+    <ul style="padding-left:22px;">
+        <li>Paracetamol</li>
+        <li>Antasida</li>
+        <li>Omeprazole</li>
+        <li>Amlodipine</li>
+        <li>Metformin</li>
+        <li>Vitamin B kompleks</li>
+        <li>Obat antibiotik sesuai resep dokter</li>
+        <li>Obat penyakit kronis sesuai rekomendasi dokter</li>
+    </ul>
+
+    <div class="warning">
+        Daftar tersebut bukan izin otomatis untuk membawa obat.
+        Seluruh obat tetap harus diperiksa dan mendapatkan
+        persetujuan petugas kesehatan Lapas.
+    </div>
+</section>
+
+<section class="card" id="dilarang">
+    <h2>Obat yang Tidak Boleh Dibawa Tanpa Izin</h2>
+
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Nama/Jenis Obat</th>
+            <th>Keterangan</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Tramadol</td>
+            <td>Obat dengan pengawasan khusus</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Alprazolam</td>
+            <td>Psikotropika</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Diazepam</td>
+            <td>Psikotropika</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Clonazepam</td>
+            <td>Psikotropika</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Codeine</td>
+            <td>Obat dengan pengawasan khusus</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Obat mengandung narkotika</td>
+            <td>Wajib mengikuti ketentuan hukum dan prosedur khusus</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Obat tanpa label</td>
+            <td>Tidak dapat diverifikasi</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Obat kedaluwarsa</td>
+            <td>Tidak layak digunakan</td>
+        </tr>
+    </table>
+
+    <div class="danger">
+        <b>DILARANG MENITIPKAN OBAT SECARA SEMBARANGAN!</b>
+        Serahkan obat kepada petugas untuk dilakukan
+        pemeriksaan dan verifikasi.
+    </div>
+</section>
+
+<section class="card" id="prosedur">
+    <h2>Prosedur Penitipan Obat</h2>
+
+    <ol style="padding-left:22px;">
+        <li>Pengunjung melaporkan kepada petugas bahwa akan menitipkan obat.</li>
+        <li>Menyerahkan obat beserta kemasan aslinya.</li>
+        <li>Melampirkan resep atau surat keterangan dokter jika diperlukan.</li>
+        <li>Petugas melakukan pemeriksaan obat.</li>
+        <li>Petugas kesehatan melakukan verifikasi dan memberikan persetujuan sesuai ketentuan.</li>
+        <li>Obat yang disetujui diberikan sesuai prosedur pelayanan kesehatan Lapas.</li>
+    </ol>
+</section>
+
+<section class="card">
+    <h2>Dasar Hukum dan Referensi</h2>
+
+    <p>
+        Permenkumham Nomor 8 Tahun 2024 tentang
+        Penyelenggaraan Keamanan dan Ketertiban pada
+        Satuan Kerja Pemasyarakatan, khususnya Pasal 29
+        mengenai pembatasan dan pengawasan penggunaan obat.
+    </p>
+
+    <p style="margin-top:10px;">
+        Permenkes Nomor 28 Tahun 2021 tentang
+        Pedoman Penggunaan Antibiotik.
+    </p>
+
+</section>
+
+</div>
+
+<footer>
+    <h3>LAPAS KELAS IIA BOJONEGORO</h3>
+    <p>Informasi Obat dan Tata Tertib Penitipan Obat</p>
+    <p>Utamakan Keamanan, Kesehatan, dan Ketertiban</p>
+    <p>&copy; 2026 Lapas Kelas IIA Bojonegoro</p>
+</footer>
+
+<script>
+function filterTable() {
+    let input = document.getElementById("cari");
+    let filter = input.value.toUpperCase();
+    let table = document.getElementById("tabelAntibiotik");
+    let rows = table.getElementsByTagName("tr");
+
+    for (let i = 1; i < rows.length; i++) {
+        let text = rows[i].innerText.toUpperCase();
+        rows[i].style.display =
+        text.includes(filter) ? "" : "none";
+    }
+}
+</script>
+
+</body>
+</html>
